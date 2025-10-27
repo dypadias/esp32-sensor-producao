@@ -7,7 +7,7 @@
 
 // --- 1. CONFIGURAÇÕES DA SUA REDE ---
 const char* ssid = "Senha123";    // <-- COLOQUE O NOME DO SEU WI-FI AQUI
-const char* password = "parangarico"; // <-- COLOQUE A SENHA DO SEU WI-FI AQUI
+const char* password = "----------"; // <-- COLOQUE A SENHA DO SEU WI-FI AQUI
 
 // --- 2. CONFIGURAÇÕES DO SENSOR ---
 const int ONE_WIRE_BUS = 4; // Pino GPIO onde o sensor está conectado
