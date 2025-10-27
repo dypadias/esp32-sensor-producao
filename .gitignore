@@ -1,0 +1,22 @@
+# Arquivos e pastas do VSCode
+.vscode/
+.history/
+
+# Arquivos e pastas do PlatformIO
+.pio/
+.sconsign.py
+.sconsign.py.id
+.sconsign.py.lock
+
+# Arquivos de build do C/C++
+*.o
+*.a
+*.so
+*.lib
+*.dll
+*.exe
+*.bin
+*.elf
+*.hex
+*.uf2
+*.map
